@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pet Adoption Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url("https://as2.ftcdn.net/v2/jpg/00/67/34/31/1000_F_67343119_zfFWhOyoyok9DJYXTbksRH58mahdZKXP.jpg");
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .confirmation-box {
+            background: rgb(55, 52, 52);
+            padding: 25px 35px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        h1 {
+            color: rgb(211, 87, 87);
+            margin-bottom: 15px;
+        }
+        .details {
+            font-size: 16px;
+            color: #ffffff;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        .details strong {
+            color: #ff7c7c;
+        }
+        .fact {
+            background: #c3989c;
+            padding: 10px;
+            border-radius: 10px;
+            font-style: italic;
+            margin-top: 10px;
+        }
+        button {
+            background: rgb(211, 87, 87);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #d63e3e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="confirmation-box">
+        <h1>Adoption Request Submitted</h1>
+        <div class="details">
+            <p><strong>Pet Name:</strong> <span id="petName"></span></p>
+            <p><strong>Applicant Name:</strong> <span id="applicantName"></span></p>
+            <p><strong>Request Number:</strong> <span id="requestNumber"></span></p>
+        </div>
+        <div class="fact" id="petFact"></div>
+        <button onclick="window.location.href='login.html'">Back to Home</button>
+    </div>
+
+    <script>
+        const petFacts = [
+            "Dogs have a sense of time and can miss their owners.",
+            "Cats have over 20 muscles that control their ears.",
+            "Birds are the closest living relatives of dinosaurs.",
+            "Dogs can learn over 1000 words and gestures.",
+            "Cats sleep for 70% of their lives."
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+        const petName = params.get('petName') || "Unknown Pet";
+        const applicantName = params.get('applicantName') || "Anonymous";
+
+        const requestNumber = "ID" + Math.floor(Math.random() * 90000 + 10000);
+        const randomFact = petFacts[Math.floor(Math.random() * petFacts.length)];
+
+        document.getElementById('petName').textContent = petName;
+        document.getElementById('applicantName').textContent = applicantName;
+        document.getElementById('requestNumber').textContent = requestNumber;
+        document.getElementById('petFact').textContent = randomFact;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dog Breeds</title>
+    <style>
+        body {
+            background-image: url("https://as2.ftcdn.net/v2/jpg/00/67/34/31/1000_F_67343119_zfFWhOyoyok9DJYXTbksRH58mahdZKXP.jpg");
+            background-repeat: repeat;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            color: #000000;
+            margin-top: 40px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-style: oblique;
+            font-weight: 2000;
+            font-size: 35px
+                    }
+        p {
+            text-align: center;
+            color: rgb(171, 28, 28);
+            font-weight: bold;
+            margin-bottom: 30px;
+             font-style: oblique;
+              font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 25px;
+        }
+        .grid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .pet-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            cursor:pointer;
+            transition: transform 0.3s ease;
+        }
+        .pet-card:hover {
+            transform: scale(1.05);
+        }
+        .pet-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .pet-card h2 {
+            margin: 10px 0;
+            color: #902a2a;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pick Your Perfect Pup</h1>
+    <p><b>Click to see more details</b></p>
+
+    <div class="grid">
+        <div class="pet-card" onclick="window.location.href='golden.html'">
+            <img src="https://images.squarespace-cdn.com/content/v1/54e7a1a6e4b08db9da801ded/fdecc7f0-42bf-4696-bd4c-73a868e5d1d2/81.jpg" alt="Golden Retriever">
+            <h2>Golden Retriever</h2>
+        </div>
+
+        <div class="pet-card" onclick="window.location.href='pomer.html'">
+            <img src="https://www.akc.org/wp-content/uploads/2017/11/Pomeranian-On-White-01.jpg" alt="Pomeranian">
+            <h2>Pomeranian</h2>
+        </div>
+    </div>
+</body>
+</html>

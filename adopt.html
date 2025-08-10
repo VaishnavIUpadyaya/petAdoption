@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Adoption</title>
+<style>
+    body {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        margin: 0;
+        background-color: #fff8f0;
+        color: #000000;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url("https://as2.ftcdn.net/v2/jpg/00/67/34/31/1000_F_67343119_zfFWhOyoyok9DJYXTbksRH58mahdZKXP.jpg");
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background-color:silver;
+        border-radius: 20px;
+    }
+
+    header h1 {
+        font-size: 2.5em;
+        color: #000000;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 35px;
+        color: #7b2323;
+        font-style:oblique;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .pet-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .pet-card:hover {
+        transform: scale(1.05);
+    }
+
+    .pet-card img {
+        width: 100%;
+        display: block;
+        border-radius: 15px;
+    }
+
+    .pet-info {
+        position: absolute;
+        bottom: -100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.6);
+        color: white;
+        padding: 15px;
+        text-align: center;
+        transition: bottom 0.3s ease;
+    }
+
+    .pet-card:hover .pet-info {
+        bottom: 0;
+    }
+
+    .pet-info h2 {
+        margin: 0;
+        font-size: 1.5em;
+    }
+
+    .pet-info button {
+        margin-top: 10px;
+        background-color: #944141;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .pet-info button:hover {
+        background-color: #e65b50;
+    }
+
+    
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Giving lovely home to a furry friend</h1>
+    <p><b>Choose the companion</b></p>
+</header>
+
+<div class="grid">
+    <div class="pet-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.xRO2aEjYKtRt0mwnLIm9MQHaFn?pid=Api&P=0&h=180" alt="Dog">
+        <div class="pet-info">
+            <h2>Dog</h2>
+            <button onclick="adoptPet('dog')">More Details</button>
+        </div>
+    </div>
+    <div class="pet-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP._J_zkeC5KSf8SlJqk5ssowHaHX?pid=Api&P=0&h=180" alt="Cat">
+        <div class="pet-info">
+            <h2>Cat</h2>
+            <button onclick="adoptPet('cat')">More details</button>
+        </div>
+    </div>
+    <div class="pet-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.mNioLc65FxrfxuKhux-QVQHaE7?pid=Api&P=0&h=180" alt="Bird">
+        <div class="pet-info">
+            <h2>Bird</h2>
+            <button onclick="adoptPet('bird')">More Details</button>
+        </div>
+    </div>
+    
+
+
+<script>
+function adoptPet(type) {
+   if(type==='dog'){
+     window.location.href = 'dog.html';
+   }else if(type==='cat'){
+     window.location.href = 'cat.html';
+}else if(type==='bird'){
+     window.location.href = 'bird.html';
+   }
+}
+</script>
+
+</body>
+</html>

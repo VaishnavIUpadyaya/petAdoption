@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <style>
+        body {background-image: url("https://d339b5nop2tkmp.cloudfront.net/assets/bfw/photos/pheobe-cut-35009c7fd07dd6b7eccf7633b0f08c001418448e5f77cdef475348f104f2a3e7.png");
+       background-repeat: no-repeat;
+    background-position:center; 
+   padding-block: 50px;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        h1 {
+            font-size: 50px;
+            text-align: center;
+            margin-top: 2px;
+            color: rgb(255, 255, 255);
+        }
+        h1 img {
+            display: block;
+            margin: 0 auto 10px;
+        }
+        .container {
+            width: 400px;
+            background-color: rgb(0, 0, 0);
+            
+            margin: 30px ;
+            border-radius: 10px;
+            box-shadow: 0px 0px 20px 0px #2e2a2a;
+            text-align: center;
+            font-size: 20px;
+             font-weight: bold;
+            color: rgb(255, 255, 255);
+            height: 475px;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .container input {
+            margin-top: 8px;
+            padding: 10px;
+            width: 80%;
+            background-color: rgb(255, 255, 255);
+           border-radius: 10px;
+        }
+        button {
+            padding:15px;
+            margin-top: 20px;
+            background-color: rgb(0, 0, 0);
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+            border-radius: 5px;
+            font-size: 20px;
+
+        }
+       
+        button:hover {
+            background-color: rgb(177, 45, 45);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <form action="confirmation.html" method="get">
+            <input type="hidden" name="petName" id="petName">
+
+            <h3>Name</h3>
+            <input type="text" placeholder="Enter here" id="name" name="applicantName">
+
+            <h3>Email</h3>
+            <input type="text" placeholder="Enter here" id="email" name="email">
+
+            <h3>Reason for adoption</h3>
+            <input type="text" placeholder="Enter here" id="reason" name="reason">
+
+            <h3>Price
+                <input type="number" placeholder="6000-30000" id="price" name="price">
+            </h3>
+            <br>
+            <button type="submit">Submit adoption request</button>
+        </form>
+    </div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const petName = params.get('petName');
+    document.getElementById('petName').value = petName;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Golden Retriever Details</title>
+    <style>
+        body {
+            background-image: url("https://as2.ftcdn.net/v2/jpg/00/67/34/31/1000_F_67343119_zfFWhOyoyok9DJYXTbksRH58mahdZKXP.jpg");
+            background-repeat: repeat;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            gap: 30px;
+        }
+
+        img {
+            width: 350px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .details {
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            max-width: 500px;
+        }
+
+        .details h2 {
+            margin: 0;
+            color: #000000;
+        }
+
+        .details p {
+            margin: 10px 0;
+            font-weight: bold;
+            color: rgb(234, 92, 92);
+        }
+
+        button {
+            background-color: rgb(0, 0, 0);
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: rgb(0, 0, 0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.sf-9GzshLVm2bpbW8wL39QHaE8?pid=Api&P=0&h=180" alt="Pomeranian">
+
+        <div class="details">
+            <h2>Pet Name: Rock</h2>
+            <p>Age: 3 Months</p>
+            <p>Fun Fact: They are quick learners and love to show off tricks. </p>
+           <button onclick="adoptPet('Rock')">Adopt Me!!</button>
+        </div>
+    </div>
+
+    <script>
+        function adoptPet(petName) {
+            window.location.href = 'main.html?petName=' + encodeURIComponent(petName);
+        }
+    </script>
+
+
+
+</body>
+</html>
+
+   
